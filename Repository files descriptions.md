@@ -38,15 +38,15 @@ Converts nanoDAS logs to txt files.
 
 Graphs 4 channels.
 
-##### sensor.py
+#### sensor.py
 
 Pre-version of a sensor class.
 
-##### simpleDASttytunnel.py
+#### simpleDASttytunnel.py
 
 Shares a remote server serial port using DAS API.
 
-##### simpleDAStunnel.py
+#### simpleDAStunnel.py
 
 Acts like a proxy between a client and a remote server.
 A port is opened on the locahost and every command sent to it is repeated to the remote host on the remote port.  
@@ -54,8 +54,6 @@ A port is opened on the locahost and every command sent to it is repeated to the
 *Doesn't use Netcat*
 
 
-##### station.py
+#### station.py
 
 Pre-version of a station class.
-
-
