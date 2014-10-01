@@ -9,5 +9,5 @@ The busConnection is a wrapper for serial and TCP connections. It includes metho
 
 # Table of content
 [Repository files descriptions] (https://github.com/UMONS-GFA/bdas/wiki/Repository-files-descriptions)  
-[Using a job scheduler] ()
+[Using a job scheduler] (https://github.com/UMONS-GFA/bdas/wiki/Using-a-job-scheduler)
 
