@@ -1,28 +1,59 @@
 #### DAStunnel.py
+Acts like a proxy between a client and a remote server.
+A port is opened on the locahost and every command sent to it is repeated to the remote host on the remote port.  
+
+*Uses Netcat (Linux systems only)*
 
 #### bridge.py
 
+Shares a remote server serial port.
+
 #### busconnection.py
+
+Low-level classes used by DAS API.
 
 #### client2.py
 
+Interactive and automatic dialogs with nanoDAS.
+
 #### createweekcmd.py
+
+Creates a command file for weekly download to use with client2.py and job scheduler like cron.
 
 #### das.py
 
+High-level classes DAS API.
+
 #### parsebintotxt.py
+
+Converts downloaded nanoDAS binary files to txt files.
 
 #### parselogtotxt.py
 
+Converts nanoDAS logs to txt files.
+
 #### plottxt.py
+
+Graphs 4 channels.
 
 ##### sensor.py
 
+Pre-version of a sensor class.
+
 ##### simpleDASttytunnel.py
+
+Shares a remote server serial port using DAS API.
 
 ##### simpleDAStunnel.py
 
+Acts like a proxy between a client and a remote server.
+A port is opened on the locahost and every command sent to it is repeated to the remote host on the remote port.  
+
+*Doesn't use Netcat*
+
+
 ##### station.py
 
+Pre-version of a station class.
 
 
