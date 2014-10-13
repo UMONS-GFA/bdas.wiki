@@ -1,7 +1,7 @@
 ### The #RI command
 Calling the Read Information command :
  
-#RI
+\#RI
 
 returns
 
