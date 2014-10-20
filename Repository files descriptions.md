@@ -26,9 +26,13 @@ Creates a command file for weekly download to use with client2.py and job schedu
 
 High-level classes DAS API.
 
-#### parsebintotxt.py
+#### parsebintotxt.py (will be replaced by calls to parse_bin_to_ascii in parsedasbin.py)
 
 Converts downloaded nanoDAS binary files to txt files.
+
+#### parsedas.py
+
+Functions to convert DAS data suche as downloaded nanoDAS binary files to other formats such as ascii files (plain text or '.dtm' which is the ascii format produced by the edas44 program and then imported in the mgr program).
 
 #### parselogtotxt.py
 
