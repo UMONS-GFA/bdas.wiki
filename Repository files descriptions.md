@@ -32,7 +32,7 @@ Converts downloaded nanoDAS binary files to txt files.
 
 #### parsedas.py
 
-Functions to convert DAS data suche as downloaded nanoDAS binary files to other formats such as ascii files (plain text or '.dtm' which is the ascii format produced by the edas44 program and then imported in the mgr program).
+Functions to convert DAS data such as downloaded nanoDAS binary files to text files (plain text or '.dtm' which is the ascii format produced by the edas44 program and then imported in the mgr program).
 
 #### parselogtotxt.py
 
