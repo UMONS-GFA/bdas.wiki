@@ -23,6 +23,7 @@ A typical command file i.e. **FullDownloadDASR001.cmd**:
 #XB
 R001full
 5400
+sync
 ```
 
 line 1 : activate DAS number 001
